@@ -23,4 +23,4 @@ This is a BH1750 light intensity sensor breakout board with a 16 bit AD converte
 * Size: 0.85*0.63*0.13"(21*16*3.3mm)
 
 **Wiring Diagram:**
-![](http://domoticx.com/wp-content/uploads/2015/06/Arduino-BH1750-schema.png)
+![](https://erriez.github.io/ErriezBH1750/BH1750_Arduino_UNO.png)
