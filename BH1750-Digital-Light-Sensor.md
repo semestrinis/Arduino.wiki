@@ -13,7 +13,7 @@ This is a BH1750 light intensity sensor breakout board with a 16 bit AD converte
 * Reading books for intensity of illumination: 50--60;
 * Home video standard intensity of illumination: 1400.
 
-**Specifications**
+**Specifications:**
 
 * Power supply voltage: +3 to 5Vdc 
 * Interface: I2C
@@ -22,5 +22,5 @@ This is a BH1750 light intensity sensor breakout board with a 16 bit AD converte
 * Small measurement variation (+/- 20%)
 * Size: 0.85*0.63*0.13"(21*16*3.3mm)
 
-**Wiring Diagram**
+**Wiring Diagram:**
 ![](http://domoticx.com/wp-content/uploads/2015/06/Arduino-BH1750-schema.png)
